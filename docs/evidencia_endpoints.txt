@@ -1,0 +1,11 @@
+﻿--- 1. POST /api/productos ---
+{"id":1,"nombre":"Laptop Gamer","descripcion":"Laptop de alto rendimiento","precio":1500.5,"stock":10}
+
+--- 2. GET /api/productos ---
+{"id":1,"nombre":"Laptop Gamer","descripcion":"Laptop de alto rendimiento","precio":1500.50,"stock":10}
+
+--- 3. PATCH /api/productos/1/stock?cantidad=2 (Reducir stock valido) ---
+{"id":1,"nombre":"Laptop Gamer","descripcion":"Laptop de alto rendimiento","precio":1500.50,"stock":8}
+
+--- 4. PATCH /api/productos/1/stock?cantidad=9999 (Reducir stock invalido/StockInsuficiente) ---
+{"timestamp":"2026-04-16T11:13:42.132481200","error":"Stock insuficiente. Disponible: 8, solicitado: 9999"}

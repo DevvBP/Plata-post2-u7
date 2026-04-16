@@ -1,0 +1,16 @@
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\domain\model\Producto.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\domain\service\ProductoDomainService.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\adapter\in\web\GlobalExceptionHandler.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\adapter\out\persistence\ProductoJpaRepository.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\ProductosApplication.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\domain\port\in\ListarProductosUseCase.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\domain\model\ProductoNotFoundException.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\domain\port\in\CrearProductoUseCase.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\adapter\out\persistence\ProductoRepositoryAdapter.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\config\BeanConfiguration.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\domain\port\in\ActualizarStockUseCase.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\adapter\out\persistence\ProductoJpaEntity.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\domain\model\PrecioInvalidoException.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\domain\port\out\ProductoRepositoryPort.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\domain\model\StockInsuficienteException.java
+C:\Users\usuario\Desktop\Plata-post2-u7\productos-hexagonal\src\main\java\com\example\hexagonal\adapter\in\web\ProductoController.java
